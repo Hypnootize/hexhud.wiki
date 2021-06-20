@@ -1,5 +1,5 @@
 # EXTRA HUD FONTS
-![](https://imgur.com/a/ENQcIqO)
+![](https://i.imgur.com/pGV3zFZ.png)
 
 With HExHUD is possible to easily change the font to a selected ammount of pre-installed fonts.
 
