@@ -2,8 +2,7 @@
 
 ## ⚙️ [SETUP](https://github.com/Hypnootize/hexhud/wiki/Setup)
 * [INSTALLATION](https://github.com/Hypnootize//wiki/Installation)
-* [RESOLUTION FIXES](https://github.com/Hypnootize/hexhud/wiki/Resolution-Fixes)
-* [TROUBLESHOOT](https://github.com/Hypnootize/hexhud/wiki/Troubleshoot)
+* [TROUBLESHOOT & KNOWN PROBLEMS](https://github.com/Hypnootize/hexhud/wiki/Troubleshoot)
 
 ## 🔧 [CUSTOMIZATION](https://github.com/Hypnootize/hexhud/wiki/Customization)
 * [CROSSHAIRS](https://github.com/Hypnootize/hexhud/wiki/Crosshairs)
