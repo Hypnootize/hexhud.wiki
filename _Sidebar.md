@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/wCDyrjY.png)
 
 ## ⚙️ [SETUP](https://github.com/Hypnootize/hexhud/wiki/Setup)
-* [INSTALLATION](https://github.com/Hypnootize//wiki/Installation)
+* [INSTALLATION](https://github.com/Hypnootize/hexhud/wiki/Installation)
 * [TROUBLESHOOT & KNOWN PROBLEMS](https://github.com/Hypnootize/hexhud/wiki/Troubleshoot)
 
 ## 🔧 [CUSTOMIZATION](https://github.com/Hypnootize/hexhud/wiki/Customization)
