@@ -1,7 +1,7 @@
 # HEALTH STYLES
 HExHUD features multiple types of health animations: `Shadow` `Minimal` `Box` `Cross` `Team Colored Cross`
 
-![](https://i.imgur.com/i49Vhgd.png)
+![](https://i.imgur.com/IyLWwkw.png)
 
 To switch between the health styles navigate to `hexhud\customizations\health style.res`, inside this file you can find five lines starting with `#base...` where each line represents a different health style.
 
