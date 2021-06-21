@@ -15,7 +15,10 @@ Quick list of issues and solutions to the most common problems during installati
 
 ## KNOWN PROBLEMS
 
-* The HUD Menus are cut off
+* Some of the HUD menus are cut off on the sides
 
   - Right now HExHUD only supports 16:9 resolutions so any other aspect ratio will suffer this problem!
 
+* When I hover a item in the backpack it overlaps the loadouts menu https://i.imgur.com/xsJi6Eu.png
+
+  - This is the only flaw with the current menu design, there isn't a known way to avoid that sadly!
