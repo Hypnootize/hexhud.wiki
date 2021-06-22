@@ -7,7 +7,7 @@ Use the side bar to navigate the wiki pages and find useful informations and ins
 Before making any edit to the HUD make sure to get a proper text editor to prevent any problem while editing the .res files! I highly suggest [Notepad++](https://notepad-plus-plus.org/downloads/)
 
 ## CONTRIBUTE TO THE WIKI
-Feel free to contribute to the HExHUD wiki by suggesting new arguments to cover
+Feel free to contribute to the HExHUD wiki by suggesting new topics to cover
 
 ## CONTACTS
 If you happen to need more help you can:
