@@ -13,5 +13,5 @@ Feel free to contribute to the HExHUD wiki by suggesting new topics to cover
 If you happen to need more help you can:
 
 * Contact me on discord @ Hypnotize#3781
-* Get help from me or other users in the [Huds.tf public Discord](http://discord.huds.tf)
+* Get help from me or other users in the [HUDS.TF Public Discord](http://discord.huds.tf)
 * _Don't add me on steam, I barely go online anymore_
