@@ -13,6 +13,7 @@
 * [HEALTH STYLE](https://github.com/Hypnootize/hexhud/wiki/Health)
 * [DAMAGE NUMBERS](https://github.com/Hypnootize/hexhud/wiki/Damage-Numbers)
 * [SCOREBOARD](https://github.com/Hypnootize/hexhud/wiki/Scoreboard)
+* [SPECTATOR STYLE](https://github.com/Hypnootize/hexhud/wiki/Spectator-Style)
 * [FRIENDS LIST](https://github.com/Hypnootize/hexhud/wiki/Friends-List)
 * [STREAMER HUD](https://github.com/Hypnootize/hexhud/wiki/Streamer-HUD)
 * [MENU BACKGROUND](https://github.com/Hypnootize/hexhud/wiki/Menu-Background)
