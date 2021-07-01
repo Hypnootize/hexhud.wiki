@@ -11,6 +11,7 @@
 * [FONTS](https://github.com/Hypnootize/hexhud/wiki/Fonts)
 * [CHAT](https://github.com/Hypnootize/hexhud/wiki/Chat)
 * [HEALTH STYLE](https://github.com/Hypnootize/hexhud/wiki/Health)
+* [UBERCHARGE](https://github.com/Hypnootize/hexhud/wiki/Ubercharge)
 * [DAMAGE NUMBERS](https://github.com/Hypnootize/hexhud/wiki/Damage-Numbers)
 * [SCOREBOARD](https://github.com/Hypnootize/hexhud/wiki/Scoreboard)
 * [SPECTATOR STYLE](https://github.com/Hypnootize/hexhud/wiki/Spectator-Style)
