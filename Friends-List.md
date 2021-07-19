@@ -1,7 +1,7 @@
 # FRIENDS LIST
 HExHUD features a couple of friends list customizations to quickly expand or remove the element!
 
-![](https://i.imgur.com/BIdGJ1W.png)
+![](https://i.imgur.com/0RFxGKG.png)
 
 To switch between the friends lists navigate to `hexhud\customizations\friends list.res`, inside this file you can find three lines starting with `#base...` where each line represents a different friend list style.
 
