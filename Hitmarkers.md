@@ -1,6 +1,6 @@
 # HITMARKERS
 
-![](https://i.imgur.com/qa3DwjQ.png)
+![](https://i.imgur.com/HGt9HHy.png)
 
 ## ENABLING THE HITMARKER
 * Navigate to `hexhud\customizations\crosshairs and hitmarker animation.txt`
