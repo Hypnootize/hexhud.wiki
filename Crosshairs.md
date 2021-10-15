@@ -1,5 +1,5 @@
 # HUD CROSSHAIRS
-![](https://i.imgur.com/qa3DwjQ.png)
+![](https://i.imgur.com/HGt9HHy.png)
 
 ## ENABLING THE CROSSHAIR
 * Navigate to `hexhud\customizations\crosshairs and hitmarker.res`
