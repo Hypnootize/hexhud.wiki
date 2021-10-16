@@ -12,7 +12,7 @@
 * Navigate to `hexhud\customizations\crosshairs and hitmarker.res` and scroll down to the HitMarker section
 * Choose a hitmarker from the screenshot above and use its attached letter as a value for `"labelText"`
 
-_for example with `"labelText"` `"2"` we will get the Overwatch styled hitmartker_
+_for example with `"labelText"` `"s"` we will get the Overwatch styled hitmartker_
 
 ### CHANGING HITMARKER SIZE
 Edit the `"font"` value to resize the hitmarker , any size between `Size:10 |` and `Size:30 |` is selectable
