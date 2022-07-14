@@ -12,6 +12,8 @@
 
 **Transparent Viewmodels:** JarateKing, komorebi
 
+**Speedometer:** Waldo, quickkennedy
+
 **Logo Design:** Zetos
 
 **SFMs:** Red vs Blue Clash by TonyC445, Scientific studies by Hidden-Maverick
