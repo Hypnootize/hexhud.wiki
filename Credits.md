@@ -18,4 +18,6 @@
 
 **SFMs:** Red vs Blue Clash by TonyC445, Scientific studies by Hidden-Maverick
 
+**HUD Editor Support:** CriticalFlaw, Revan
+
 **HUD Help, Feedback and Ideas:** Zetos, JackyLegs, Jarateking, Omnibombulator, and the whole HUDS.TF Discord
