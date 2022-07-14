@@ -1,4 +1,4 @@
-![](https://i.imgur.com/xX2ou3i.png)
+![](https://i.imgur.com/RkEp1Wu.png)
 
 # WELCOME TO THE HEX HUD WIKI!
 Use the side bar to navigate the wiki pages and find useful informations and instructions about HExHUD!
