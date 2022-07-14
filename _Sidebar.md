@@ -17,6 +17,7 @@
 * [SPECTATOR STYLE](https://github.com/Hypnootize/hexhud/wiki/Spectator-Style)
 * [STREAMER HUD](https://github.com/Hypnootize/hexhud/wiki/Streamer-HUD)
 * [MENU BACKGROUND](https://github.com/Hypnootize/hexhud/wiki/Menu-Background)
+* [SPEEDOMETER](https://github.com/Hypnootize/hexhud/wiki/Speedometer)
 * [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/hexhud/wiki/Transparent-Viewmodels)
 
 ## 🔗 [LINKS](https://github.com/Hypnootize/hexhud/wiki/Links)
