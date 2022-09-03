@@ -12,7 +12,7 @@
 
 **Transparent Viewmodels:** JarateKing, komorebi
 
-**Speedometer:** Waldo, quickkennedy
+**Speedometer:** Waldo, quickkennedy, SgtPugs, Peaches
 
 **Logo Design:** Zetos
 
