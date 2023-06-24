@@ -9,9 +9,15 @@ Quick list of issues and solutions to the most common problems during installati
 
    - Make sure you are installing the HUD in the same drive as TF2 is installed.
 
+   - For **Linux** users specifically, make sure that all the folders and files use lowercase names only
+
 * The HUD looks different than whats shown in the screenshots:
 
   - Make sure you don't have multiple HUDs inside the custom folder.
+
+* The HUD appears broken with the menu screens being white:
+
+  - This is a common issue when the HUD is paired with other mods that make use of the ClientSchemer.res files, the only real solution to this would be to integrate both the HUD's Clientscheme and the MOD Clientscheme in a single file so that they don't conflict with eachother
 
 ## KNOWN PROBLEMS
 
