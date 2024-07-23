@@ -35,7 +35,7 @@ exec hex_customization.cfg
 
 * Some of the HUD menus are cut off on the sides
 
-  - Right now HExHUD only supports 16:9 resolutions so any other aspect ratio will suffer this problem!
+  - Right now HExHUD only supports 16:9 and 16:10 resolutions so any other aspect ratio will suffer this problem!
 
 
 * Hovering a item in the backpack overlaps the loadouts menu https://i.imgur.com/xsJi6Eu.png
