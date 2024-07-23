@@ -1,25 +1,37 @@
-# TROUBLESHOOT
-Quick list of issues and solutions to the most common problems during installation and usage.
+Quick list of issues and solutions to the most common problems during HUD installation and usage.
 
-## COMMON ISSUES
-* The HUD still shows as default after the installation:
+## INSTALLATION
+* **The HUD still shows as default after the installation:**
 
-   - Make sure you move the HUD to the correct path `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom\hex-master` and inside the `hexhud-master` you want to have: `customizations` `materials` `resource` `scripts` `info.vdf` like shown here:
-![](https://i.imgur.com/ILr4A37.png)
+   - Make sure you move the HUD folder to the correct path `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom\hexhud` and inside the `hexhud` you want to have:
 
-   - Make sure you are installing the HUD in the same drive as TF2 is installed.
+     - `cfg`
+     - `materials`
+     - `resource`
+     - `scripts`
+     - `sound`
+     - `info.vdf`
 
-   - For **Linux** users specifically, make sure that all the folders and files use lowercase names only
+   - Make especially sure the resource,scripts and info.vdf are present, if any of these folders is missing consider re-downloading the HUD as the HUD might be corrupted
 
-* The HUD looks different than whats shown in the screenshots:
+   - Make sure you are installing the HUD in the same drive as TF2 is installed, to avoid installing the HUD in the wrong drive browse the game files directly from steam by opening `Steam > TF2 > Properties > Installed Files > Browse` then open `tf > custom`
+
+* **The HUD looks different than whats shown in the screenshots:**
 
   - Make sure you don't have multiple HUDs inside the custom folder.
+  - If no other HUD is present then it might be caused by another MOD inside custom using the same files featured inside the HUD.
 
-* The HUD appears broken with the menu screens being white:
+## CUSTOMIZATIONS MENU
 
-  - This is a common issue when the HUD is paired with other mods that make use of the ClientSchemer.res files, the only real solution to this would be to integrate both the HUD's Clientscheme and the MOD Clientscheme in a single file so that they don't conflict with eachother
+If the game fails to apply the chosen settings inside the customization menu, then it's likely that your custom folder features another MOD that makes also use of the `valve.rc` file
 
-## KNOWN PROBLEMS
+To get around that simply add this line to your `autoexec.cfg`
+
+```
+exec hex_customization.cfg
+```
+
+## OTHER KNOWN HEXHUD PROBLEMS
 
 * Some of the HUD menus are cut off on the sides
 
@@ -34,3 +46,7 @@ Quick list of issues and solutions to the most common problems during installati
 * Unable to switch to the competitive rank https://i.imgur.com/fR8DHzX.jpg
 
   - I decided to integrate the rank panel with the dashboard and therefore a consequence of this is the inability on changing the displayed rank type
+
+* Strange Mumble overlay look
+
+   - This is caused by `mat_aaquality`, the HUD uses this command in order to reload the main menu after certain settings are selected in the customization menu, when the value is changed, as a side effect, it might change the look of certain overlays like the mumble one. To fix this problem simply run `mat_aaquality 0` in console or if it's already present in your config a game reload is all that's needed to fix the problem.
