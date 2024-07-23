@@ -2,6 +2,7 @@
 
 * [DOWNLOAD](https://github.com/Hypnootize/hexhud/archive/master.zip)
 * [SCREENSHOTS](https://imgur.com/a/ENQcIqO)
-* [HUDS.TF](https://huds.tf/site/s-HExHUD--3435)
+* [COMFIGHUDS](https://comfig.app/huds/page/hexhud)
+* [TF2HUDS](https://tf2huds.dev/hud/HExHUD)
 * [GAMEBANANA](https://gamebanana.com/mods/298232)
 * [TEAMFORTRESS TV](https://www.teamfortress.tv/59727/hexhud)
