@@ -6,9 +6,11 @@ In order to download HExHUD from GitHub click the `<> Code` button to go back to
 Alternatively a direct HUD download can be found [HERE](https://github.com/Hypnootize/hexhud/archive/master.zip)
 
 ## EXTRACTING AND INSTALLING THE HUD
-The HUD archive `hexhud-master.zip` can be extracted with any extraction software such as [7Zip](https://www.7-zip.org/download.html) or [WinRar](https://www.win-rar.com) Once the HUD is extracted we should have our `hexhud-master` folder ready to install.
+The HUD archive `hexhud-master.zip` can be extracted with any extraction software such as [7Zip](https://www.7-zip.org/download.html) or [WinRar](https://www.win-rar.com). 
 
-Now open Steam and right click on `TF2 > Properties > Installed Files > Browse` then open `tf > custom` (if the `custom` folder is missing you can simply create one), and paste the `hexhud-master` folder inside
+Once the HUD is extracted you should have a `hexhud-master` folder, inside it should feature the cfg, materials, resource, scripts folders as well as the info.vdf file. Before advancing forward please renamed the folder from `hexhud-master` to just `hexhud`.
+
+Now open Steam and right click on `TF2 > Properties > Installed Files > Browse` then open `tf > custom` (if the `custom` folder is missing you can simply create one), and paste the `hexhud` folder inside
 
 If the hud is installed correclty your custom folder should look something like this:
 
