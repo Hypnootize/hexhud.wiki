@@ -6,12 +6,9 @@ HExHUD features two types of spectator HUD designs:
 - Hurt health bar only
 - Hurt and Buff health bar
 
-![](https://i.imgur.com/kWDWxzM.png)
+![Spectator](https://github.com/user-attachments/assets/9f4201cd-4446-40da-8904-eb57b72c542f)
 
-To switch between the three:
+You can easily switch between the three from the in-game customization menu.
 
-- Navigate to hexhud\customizations\spectator_styles, inside this folder you can find the three folders `health bar disabled` and `health bar low only` `health bar low and buff`
-- Open the folder matching the customization you want to install 
-- From this folder copy both `spectatortournament.res` and `spectatortournamentguihealth.res`
-- Go back to the HExHUD `resource/ui` folder and paste both files previously copied, when asked if you want to replace the files make sure you click YES!
-- DONE!
+## RESOLUTION FIXES
+Due to how the health bars work they will also need to be adapted to each resolution. The most common resolution can be directly selected in the customization menu, however, if yours isn't available, you can manually adapt it. I'd recommend selecting the closest option to your resolution in the customization menu then opening the file responsible for the selected option. For example if you select `1280x720` you will want to navigate to `hexhud\resource\ui\customizations\spectator` and open the `spectatortournament_1280x720.res`. Inside the file simply adjust the `"HealthBonusPosAdj"` value until the bar length corresponds to the actual player health!
