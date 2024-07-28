@@ -1,7 +1,7 @@
 # LINKS
 
 * [DOWNLOAD](https://github.com/Hypnootize/hexhud/archive/master.zip)
-* [SCREENSHOTS](https://imgur.com/a/ENQcIqO)
+* [SCREENSHOTS](https://github.com/Hypnootize/hexhud/blob/screenshots/showcase.md)
 * [COMFIGHUDS](https://comfig.app/huds/page/hexhud)
 * [TF2HUDS](https://tf2huds.dev/hud/HExHUD)
 * [GAMEBANANA](https://gamebanana.com/mods/298232)
