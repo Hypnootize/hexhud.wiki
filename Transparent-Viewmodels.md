@@ -1,31 +1,13 @@
-# TRANSPARENT VIEWMODELS
+![](https://raw.githubusercontent.com/Hypnootize/hexhud/screenshots/78_Transparent_Viewmodels_Customization.png)
 
-![](https://i.imgur.com/WwX7vsL.png)
+Transparent Viewmodels can be enabled and disabled from the Customizations Menu, they require DirectX lever of 9 or higher in order to work, DX8 doesn't support refracts which is key to make things work, therefore if the viewmodels are enabled with DX9 or lower they will simply not be displayed.
 
-In order to enable the transparent viewmodels:
-
-* Navigate to the `customizations` folder and open the `transparent viewmodels.res`
-* Inside the file remove the double `//` before `#base...` from the transparent viewmodels customization line in order to enable it
-
+If the transparent viewmodels fail to show up even with DirectX 9 or higher then something inside the config is most likely blocking some needed commands, here is a list of commands you can run in console to help optimize the viewmodel transparency
 ```
-From:
-//#base "../scripts/transparent_viewmodels.res"
-
-To:
-#base "../scripts/transparent_viewmodels.res"
-```
-
-Comment the line again to disable the transparent viewmodels. It's possible to enable and disable transparent viewmodels even while in game by commenting or uncommenting the line and then using `hud_reloadscheme`
-
-## EXTRA COMMANDS
-
-For any problem such as transparent viewmodels not showing at all or not showing as intended you can try to use these commands:
-
-```
-mat_motion_blur_enabled "1"
-mat_motion_blur_strength "0"
-mat_disable_bloom "1"
-mat_hdr_level "0"
-mat_colcorrection_disableentities "1"
-mat_colorcorrection "0"
+mat_motion_blur_enabled 1
+mat_motion_blur_strength 0
+mat_disable_bloom 1
+mat_hdr_level 0
+mat_colcorrection_disableentities 1
+mat_colorcorrection 0
 ```
