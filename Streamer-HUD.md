@@ -6,8 +6,5 @@ The streamer mode aims to remove all the information that could be used to track
 
 ## HOW TO ACTIVATE THE STREAMER MODE
 
-Navigate to `hexhud\customizations` look for the `streamermode_` folder and simply rename it to `streamermode` to enable it.
+The streamer mode can now be activated and de-activated directly from the in-game customization menu. Enabling and disabling it might take a couple of seconds and even freeze the game for a split second due to it needing to reload certain menu parts, however it comes with the trade off of not needing any game restarts, it can be enabled or disabled at any time!
 
-Its advised to enable or disable the streamer mode when you are outside of the game to prevent some minor bugs but it should also be possible to toggle it on and off while in game just make sure to `hud_reloadscheme` once you enable/disable it!
-
-Along the streamer mode I suggest you use `"hud_saytext_time" "0"` to disable the chat!
