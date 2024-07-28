@@ -1,35 +1,35 @@
-# EXTRA HUD FONTS
-![](https://i.imgur.com/pGV3zFZ.png)
+HExHUD features some pre-installed alternative fonts, as shown in this showcase:
 
-With HExHUD is possible to easily change the font to a selected ammount of pre-installed fonts.
+![fonts](https://raw.githubusercontent.com/Hypnootize/hexhud/screenshots/73_Font_Customization.png)
 
-NOTE: The extra fonts will only affect a very limited ammount of HUD elements in order to prevent any problem with the HUD functionality. Most notable changes are the Health, Ammo, Ubercharge and Damage!
+Each showcased font can be enabled from the HUD's customizations menu, a game restart will be needed each time a font change is made!
 
-## HOW TO CHANGE THE FONT
-In order to change the font navigate to `hexhud\customizations\alternative fonts.res`, inside this file you can find a list of `#base...` lines where each line represents a different font.
+**Note: the HUD is built around `Novecento` therefore any alternative font might come with some slight miss-alignments**
 
-* Choose a font from the screenshot above 
-* Remove the double slash `//` from the line representing the choosen font
+## Adding Custom Fonts
+If the font you are looking to use is not featured in the pre-installed fonts then you can opt to manually add it! This will require two main steps:
 
-![](https://i.imgur.com/Ket1ebi.png)
-* **IMPORTANT**, Make sure to add the double slash `//` to any other line previously in use
+### 1) Font installation:
+First of all add your font file inside `hexhud\resource\ui\customizations\fonts\font_files`, next open `hexhud\resource\scheme\font_paths.res`, at the end of this file you want to add the installation path to your custom font, I'll use `Roboto` font for this example:
 
-_QUICK EXAMPLE_
+![font](https://github.com/user-attachments/assets/5241fc4f-ffc0-438c-83cc-7cdd714ea533)
 
-If I want the `Quake` font to be active it will look like this:
+First make sure you use a free installation slot, `"37"` in this example, then set the path to your custom font, in this case `"font"	"resource/scheme/fonts/fonts_optional/roboto.ttf"` depending on the font type it's extension might be either `.ttf` or `.otf` make sure to double check if you are using the correct one! Last set the font `"name"`, you can check what your font's family name is by right clicking on the font files and selecting the details tab like shown above.
 
-```
-//#base "../resource/scheme/alternative_fonts/avenir.res"				// AVENIR
-//#base "../resource/scheme/alternative_fonts/cerbetica.res"			        // CERBETICA
-//#base "../resource/scheme/alternative_fonts/lato.res"					// LATO
-//#base "../resource/scheme/alternative_fonts/lexend.res"				// LEXEND
-//#base "../resource/scheme/alternative_fonts/neutra.res"				// NEUTRA
-//#base "../resource/scheme/alternative_fonts/product.res"				// PRODUCT
-//#base "../resource/scheme/alternative_fonts/product_bold.res"			        // PRODUCT BOLD
-#base "../resource/scheme/alternative_fonts/quake.res"				        // QUAKE
-//#base "../resource/scheme/alternative_fonts/renogare.res"				// RENOGARE
-//#base "../resource/scheme/alternative_fonts/roboto.res"				// ROBOTO
-//#base "../resource/scheme/alternative_fonts/rubik.res"				// RUBIK
-//#base "../resource/scheme/alternative_fonts/surface.res"				// SURFACE
-//#base "../resource/scheme/alternative_fonts/tf2.res"					// TF2
-``` 
+Once the font is installed head to the `hexhud\resource\ui\customizations\fonts` folder and open the `custom.res` file. This file is intended for easy and quick user side font installation.
+
+Inside the file the main objective will be to replace each `"name" "MY_CUSTOM_FONT"` line to use your custom font's name instead, in my case for `Roboto Bold` I'll be looking to get: 
+
+![font2](https://github.com/user-attachments/assets/050f61ff-9e5f-48d7-b980-20d243dba1a7)
+
+In most text editors you can do this step with a simple search and replace, for example search `"MY_CUSTOM_FONT"` and replace with `"Roboto Bold"` to quickly replace each instance in the file!
+
+### 2) Set the font as active:
+
+Now that the font is installed it's time to set it as the active font, simply open TF2 and in the console run the alias `hex_font_custom`.
+
+You can now restart the game and if everything was done correctly the font should appear in-game!
+
+### 3) [OPTIONAL] Tweak the font sizes:
+
+All fonts are different from one another therefore you will often need to slightly teak their size, this can be done from the same file used before `hexhud\resource\ui\customizations\fonts\custom.res` here you'll have a list of font entries each one representing a different HUD element and each one can be edited in size by tweaking it's `"tall"` value to fine tune the size!
