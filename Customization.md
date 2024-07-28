@@ -7,17 +7,14 @@ With the introduction of HExHUD 2.0 all customizations can be directly managed f
 If you wish to learn more on how this customization method works check out the [Basefile Script Integration](https://github.com/JarateKing/TF2-Hud-Reference/blob/master/1-APPENDIX/BasefileScriptIntegration.md) guide by JarateKing. As always feel free to make suggestion on new customizations and improvements!
 
 If you are looking for more information about the featured customizations, you can browse the following pages:
-* [CROSSHAIRS](https://github.com/Hypnootize/hexhud/wiki/Crosshairs)
-* [HITMARKERS](https://github.com/Hypnootize/hexhud/wiki/Hitmarkers)
 * [COLORS](https://github.com/Hypnootize/hexhud/wiki/Colors)
 * [FONTS](https://github.com/Hypnootize/hexhud/wiki/Fonts)
-* [CHAT](https://github.com/Hypnootize/hexhud/wiki/Chat)
-* [HEALTH STYLE](https://github.com/Hypnootize/hexhud/wiki/Health)
-* [UBERCHARGE](https://github.com/Hypnootize/hexhud/wiki/Ubercharge)
+* [HEALTH - AMMO - UBER](https://github.com/Hypnootize/hexhud/wiki/Health)
 * [DAMAGE NUMBERS](https://github.com/Hypnootize/hexhud/wiki/Damage-Numbers)
-* [SCOREBOARD](https://github.com/Hypnootize/hexhud/wiki/Scoreboard)
+* [CROSSHAIRS & HITMARKERS](https://github.com/Hypnootize/hexhud/wiki/Crosshairs-&-Hitmarkers)
 * [SPECTATOR STYLE](https://github.com/Hypnootize/hexhud/wiki/Spectator-Style)
 * [STREAMER HUD](https://github.com/Hypnootize/hexhud/wiki/Streamer-HUD)
-* [MENU BACKGROUND](https://github.com/Hypnootize/hexhud/wiki/Menu-Background)
 * [SPEEDOMETER](https://github.com/Hypnootize/hexhud/wiki/Speedometer)
 * [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/hexhud/wiki/Transparent-Viewmodels)
+* [CHAT](https://github.com/Hypnootize/hexhud/wiki/Chat)
+* [CUSTOM BACKGROUNDS](https://github.com/Hypnootize/hexhud/wiki/Custom-Backgrounds)
