@@ -1,18 +1,9 @@
-# SPEEDOMETER
+![](https://raw.githubusercontent.com/Hypnootize/hexhud/screenshots/79_Speedometer_Customization.gif)
 
-![](https://i.imgur.com/fActVyN.png)
+The speedometer can be use to track your current horizontal velocity while playing, this is especially important in jumping!
 
-In order to enable the speedometer:
+It can be toggled from the customization menu, however to edit it's positioning and colors you are looking to edit the `hexhud\resource\ui\customizations\speedometer\speedometer.res` file
 
-* Navigate to the `customizations` folder and open the `speedometer.res`
-* Inside the file remove the double `//` before `#base...` from the speedometer customization line in order to enable it
+Positioning wise, it features an anchor element at the start of the file for easy repositioning, use the `xpos` and `ypos` of `"Speed_Anchor"` to move the speedometer around.
 
-```
-From:
-//#base "../resource/ui/speedometer.res"
-
-To:
-#base "../resource/ui/speedometer.res"
-```
-
-Comment the line again to disable the speedometer. It's possible to enable and disable the speedometer even while in game by commenting or uncommenting the line and then using `hud_reloadscheme`
+The speedometer can also be re-colored by editing the `"DrawColor"` for each one of the elements in the file!
