@@ -5,7 +5,6 @@
 * [TROUBLESHOOT & KNOWN PROBLEMS](https://github.com/Hypnootize/hexhud/wiki/Troubleshoot)
 
 ## 🔧 [CUSTOMIZATION](https://github.com/Hypnootize/hexhud/wiki/Customization)
-* [STYLES](https://github.com/Hypnootize/hexhud/wiki/Styles)
 * [COLORS](https://github.com/Hypnootize/hexhud/wiki/Colors)
 * [FONTS](https://github.com/Hypnootize/hexhud/wiki/Fonts)
 * [HEALTH STYLE](https://github.com/Hypnootize/hexhud/wiki/Health)
