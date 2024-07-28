@@ -14,11 +14,11 @@
 * [HITMARKERS](https://github.com/Hypnootize/hexhud/wiki/Hitmarkers)
 * [SPECTATOR STYLE](https://github.com/Hypnootize/hexhud/wiki/Spectator-Style)
 * [STREAMER HUD](https://github.com/Hypnootize/hexhud/wiki/Streamer-HUD)
-* [MENU BACKGROUND](https://github.com/Hypnootize/hexhud/wiki/Menu-Background)
 * [SPEEDOMETER](https://github.com/Hypnootize/hexhud/wiki/Speedometer)
 * [UBERCHARGE](https://github.com/Hypnootize/hexhud/wiki/Ubercharge)
 * [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/hexhud/wiki/Transparent-Viewmodels)
 * [CHAT](https://github.com/Hypnootize/hexhud/wiki/Chat)
+* [CUSTOM BACKGROUNDS](https://github.com/Hypnootize/hexhud/wiki/Custom-Backgrounds)
 
 ## 🔗 [LINKS](https://github.com/Hypnootize/hexhud/wiki/Links)
 * [DOWNLOAD](https://github.com/Hypnootize/hexhud/archive/master.zip)
