@@ -7,7 +7,7 @@
 ## 🔧 [CUSTOMIZATION](https://github.com/Hypnootize/hexhud/wiki/Customization)
 * [COLORS](https://github.com/Hypnootize/hexhud/wiki/Colors)
 * [FONTS](https://github.com/Hypnootize/hexhud/wiki/Fonts)
-* [HEALTH - AMMO - UBER](https://github.com/Hypnootize/hexhud/wiki/Health)
+* [HEALTH - AMMO - UBER](https://github.com/Hypnootize/hexhud/wiki/Health-%E2%80%90-Ammo-%E2%80%90-Uber)
 * [DAMAGE NUMBERS](https://github.com/Hypnootize/hexhud/wiki/Damage-Numbers)
 * [CROSSHAIRS & HITMARKERS](https://github.com/Hypnootize/hexhud/wiki/Crosshairs-&-Hitmarkers)
 * [SPECTATOR STYLE](https://github.com/Hypnootize/hexhud/wiki/Spectator-Style)
