@@ -1,4 +1,4 @@
-![](https://i.imgur.com/RkEp1Wu.png)
+![](https://raw.githubusercontent.com/Hypnootize/hexhud/screenshots/102_Transparent_Label_Banner.png)
 
 # WELCOME TO THE HEX HUD WIKI!
 Here you can find some extra information about the HUD and its customizations, use the side bar to navigate through the wiki pages!
