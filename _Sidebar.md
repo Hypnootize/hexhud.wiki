@@ -1,4 +1,4 @@
-![](https://i.imgur.com/DYdLQEY.png)
+![](https://raw.githubusercontent.com/Hypnootize/hexhud/screenshots/100_Banner_Square.png)
 
 ## ⚙️ [SETUP](https://github.com/Hypnootize/hexhud/wiki/Setup)
 * [INSTALLATION](https://github.com/Hypnootize/hexhud/wiki/Installation)
